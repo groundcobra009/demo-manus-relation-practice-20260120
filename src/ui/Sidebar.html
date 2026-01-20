@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+    <meta charset="UTF-8">
+    <title>サイドバー</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        padding: 16px;
+        margin: 0;
+        background: #f6f8fb;
+        color: #1f2937;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 12px;
+        padding: 16px;
+        box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+        margin-bottom: 16px;
+      }
+
+      .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 12px;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 10px;
+        background: #e0f2fe;
+        color: #0369a1;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .actions {
+        display: grid;
+        gap: 8px;
+      }
+
+      .button {
+        background: #2563eb;
+        border: none;
+        color: #ffffff;
+        padding: 10px 12px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .button.secondary {
+        background: #e2e8f0;
+        color: #0f172a;
+      }
+
+      .summary {
+        display: grid;
+        gap: 8px;
+        font-size: 13px;
+        color: #475569;
+      }
+
+      .summary strong {
+        color: #0f172a;
+      }
+
+      .list {
+        margin: 8px 0 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 6px;
+      }
+
+      .list li {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        padding: 8px 10px;
+        background: #f1f5f9;
+        border-radius: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <div>
+          <h2>GASダッシュボード</h2>
+          <p>スプレッドシートの操作をすばやく実行できます。</p>
+        </div>
+        <span class="badge">LIVE</span>
+      </div>
+      <div class="summary">
+        <div><strong>最終更新:</strong> 1分前</div>
+        <div><strong>ステータス:</strong> 正常稼働</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>クイックアクション</h3>
+      <div class="actions">
+        <button class="button" type="button">
+          サンプルを実行
+          <span>▶</span>
+        </button>
+        <button class="button secondary" type="button">
+          スプレッドシート情報
+          <span>ℹ</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>最近の処理</h3>
+      <ul class="list">
+        <li><span>未読メールを記録</span><span>2分前</span></li>
+        <li><span>今週の予定を記録</span><span>10分前</span></li>
+        <li><span>リマインド送信</span><span>昨日</span></li>
+      </ul>
+    </div>
+
+    <script>
+      // サイドバーのスクリプトをここに追加
+    </script>
+  </body>
+</html>
